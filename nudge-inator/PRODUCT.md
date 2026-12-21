@@ -2,7 +2,7 @@
 
 <!-- impeccable:product-schema 1 -->
 
-This record covers the Nudge-inator website (`nudge-inator/`: home, privacy and support pages). The app itself is a native iPhone app built elsewhere. This site is a web surface that presents it.
+This record covers the Nudge-inator website (`nudge-inator/`: home, privacy, accessibility and support pages). The app itself is a native iPhone app built elsewhere. This site is a web surface that presents it.
 
 ## Platform
 
@@ -18,7 +18,7 @@ On the site, visitors come to understand how it nudges, decide to get it from th
 
 ## Product Purpose
 
-Nudge-inator is an iPhone app that keeps nudging you about a reminder until you tap Done. The site explains what it does, points people to the App Store, hosts the privacy policy, and offers support and tutorials. Success means a visitor understands the mechanism and gets the app, or a user gets their problem answered.
+Nudge-inator is an iPhone app that keeps nudging you about a reminder until you tap Done. The site explains what it does, points people to the App Store, hosts the privacy policy, says which accessibility features the app supports, and offers support and tutorials. Success means a visitor understands the mechanism and gets the app, or a user gets their problem answered.
 
 ## Positioning
 
